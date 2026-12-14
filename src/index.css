@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+  --bg-void: #0B0B0D;
+  --bg-elevated: #141418;
+  --glass-bg: rgba(20, 20, 24, 0.72);
+  --glass-bg-strong: rgba(14, 14, 18, 0.9);
+  --glass-surface: rgba(255, 255, 255, 0.05);
+  --glass-surface-hover: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-border-strong: rgba(255, 255, 255, 0.26);
+  --glass-blur: blur(14px);
+
+  --text-primary: #FFFFFF;
+  --text-secondary: #B8B8C4;
+  --text-muted: #7C7C8A;
+
+  --accent-white: #FFFFFF;
+  --accent-white-text: #0B0B0D;
+  --accent-crimson: #DC2626;
+  --accent-crimson-soft: rgba(220, 38, 38, 0.16);
+  --accent-crimson-border: rgba(220, 38, 38, 0.45);
+  --accent-green: #22C55E;
+  --accent-green-dark: #16A34A;
+  --accent-green-soft: rgba(34, 197, 94, 0.16);
+  --accent-green-border: rgba(34, 197, 94, 0.45);
+
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  --shadow-glass: 0 12px 36px rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+  font-family: inherit;
+}

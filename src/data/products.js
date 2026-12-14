@@ -1,0 +1,111 @@
+export const SHOP_NAME = 'Fama & Cortes';
+export const DELIVERY_FEE = 2000;
+export const NEQUI_PHONE = '300 852 2953'; // Número para pagos al negocio
+export const WHATSAPP_NUMBER = '573008522953';
+export const NEQUI_QR_IMAGE = '/QR-Prueba.png'; // Reemplaza con la ruta o base64 completo de tu QR
+
+export const CATEGORIES = [
+  'Todos',
+  'Carnes',
+  'Pollo',
+  'Menudencias',
+  'Quesos',
+  'Salsas',
+  'Condimentos',
+  'Arepas',
+];
+
+export const PRODUCTS = [
+  {
+    id: 'carne-churrasco',
+    name: 'Churrasco de Res',
+    category: 'Carnes',
+    type: 'weight',
+    allowsMolida: true,
+    pricePerLb: 14500,
+    description: 'Corte jugoso con marmoleo parejo, ideal para plancha o parrilla.',
+    image: 'Imagenes/carne-churrasco.jpg',
+  },
+  {
+    id: 'carne-punta-anca',
+    name: 'Punta de Anca',
+    category: 'Carnes',
+    type: 'weight',
+    allowsMolida: true,
+    pricePerLb: 16800,
+    description: 'Tapa de cuadril seleccionada con capa de grasa natural.',
+    image: 'Imagenes/carne-punta-anca.jpg',
+  },
+  {
+    id: 'carne-sobrebarriga',
+    name: 'Sobrebarriga Delgada',
+    category: 'Carnes',
+    type: 'weight',
+    allowsMolida: true,
+    pricePerLb: 11900,
+    description: 'Corte tradicional colombiano perfecto para sudar o asar.',
+    image: 'Imagenes/arepa-maiz.jpg',
+  },
+  {
+    id: 'pollo-pechuga',
+    name: 'Pechuga de Pollo',
+    category: 'Pollo',
+    type: 'weight',
+    allowsMolida: false,
+    pricePerLb: 9800,
+    description: 'Filete limpio sin hueso ni piel, fresco del día.',
+    image: 'Imagenes/pollo-pechuga.jpg',
+  },
+  {
+    id: 'menudencias-alas',
+    name: 'Alas y Costillitas de Pollo',
+    category: 'Menudencias',
+    type: 'weight',
+    allowsMolida: false,
+    pricePerLb: 7200,
+    description: 'Alas enteras seleccionadas y limpias, listas para adobar.',
+    image: 'Imagenes/menudencias-alas.jpg',
+  },
+  {
+    id: 'queso-campesino',
+    name: 'Queso Campesino Fresco',
+    category: 'Quesos',
+    type: 'cheese',
+    variants: {
+      bloque: { label: 'Bloque entero (1 kg)', price: 18500 },
+      porcionado: { label: 'Porcionado (500 g)', price: 10200 },
+    },
+    description: 'Queso fresco artesanal de finca, suave y bajo en sal.',
+    image: 'Imagenes/queso-campesino.jpg',
+  },
+  {
+    id: 'salsa-chimichurri',
+    name: 'Chimichurri de la Casa',
+    category: 'Salsas',
+    type: 'unit',
+    packLabel: 'Frasco 250 ml',
+    unitPrice: 9500,
+    description: 'Perejil fresco, ajo confitado, orégano y aceite vegetal.',
+    image: 'Imagenes/salsa-chimichurri.jpg',
+  },
+  {
+    id: 'condimento-adobo',
+    name: 'Adobo Criollo Fama',
+    category: 'Condimentos',
+    type: 'unit',
+    packLabel: 'Sobre 120 g',
+    unitPrice: 4800,
+    description: 'Mezcla de comino, paprika ahumada, ajo y pimienta negra.',
+    image: 'Imagenes/condimento-adobo.jpg',
+  },
+  {
+    id: 'arepa-maiz',
+    name: 'Arepas de Maíz Blanco',
+    category: 'Arepas',
+    type: 'unit',
+    packLabel: 'Paquete x 5 und',
+    unitPrice: 5500,
+    description: 'Asadas en tiesto, listas para calentar y acompañar el corte.',
+    image: 'Imagenes/arepa-maiz.jpg',
+  },
+];
